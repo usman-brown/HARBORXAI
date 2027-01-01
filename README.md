@@ -47,6 +47,27 @@ Harbor uses NIST Zero Trust and OWASP guidance as design references. It does not
 claim formal compliance. Docker isolation does not equal VM-level isolation, and
 Cloudflare Tunnel does not replace application-level authorization.
 
+## Marketing site development
+
+The marketing experience is built with React, TypeScript and Vite.
+
+```bash
+npm install
+npm run dev
+npm run typecheck
+npm run build
+npm run preview
+```
+
+The marketing site uses GSAP, ScrollTrigger and `@gsap/react` for its cinematic
+entrance, pointer-responsive hero composition, scroll-linked transitions and
+pinned desktop narrative. The pinned story falls back to a stacked mobile layout.
+Animations respect `prefers-reduced-motion`.
+
+The hero dashboard, architecture diagrams and security request flow are design
+previews. They do not connect to a live Harbor backend or represent live telemetry
+or active enforcement. Planned integrations are not described as live.
+
 ## License
 
 TBD
